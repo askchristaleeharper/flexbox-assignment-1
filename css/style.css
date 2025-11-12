@@ -1,0 +1,124 @@
+/*I start with a browser reset 
+as a habit 
+to help get more consistent outcomes
+reducing unexpected sizing surprises*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+} /*I'm guessing it's times new roman*/
+
+
+body {
+    margin: 0.5%;
+    display: flex;
+    flex-direction: column;
+}
+
+/*starting with a period as my css selector 
+allows me to select classes 
+like header class header-container*/
+ /* lining things up: I picked 200px height so that my main container and my header container could be the same height*/
+.header-container {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center; /*vertically center items*/
+/*box model & style*/
+    border-color: black;
+    border-style: solid;
+    border-width: 0.1%;
+    background-color: rgb(211, 211, 211);
+    padding: 1.5%;
+    margin-bottom: 2%; /*space between header & main?*/
+}
+
+/*boxes in header container*/
+img[src="https://avatars.githubusercontent.com/u/151690059?v=4"] {
+    width: 20%;
+    height: 100%; /*will fit to the 200px I picked earlier for header container*/
+    margin:1.5%;
+}
+
+.header-item1 {
+    width: 30%;
+    height: 100%; /*making items same height as image*/
+    display: flex;
+    flex-direction: row;
+    align-items: center; /*vertically*/
+    /*box model & style*/
+    margin: 1.5%;
+    padding-top: 12.5px;
+    padding-bottom: 12.5px;
+    padding-left: 10px;
+    border-color: rgb(2, 1, 1);
+    border-style: solid;
+    border-width: 0.1%;
+    color: black;
+    background: rgb(237, 115, 178);
+}
+
+.header-item2 {
+    width: 30%;
+    height: 100%;
+    display: inline-flex; /*seeing if inline-flex does anything different than just saying flex*/
+    flex-direction: row;
+    align-items: center; /*vertically center*/
+    /*box model & color*/
+    margin: 1.5%;
+    padding-top: 12.5px;
+    padding-bottom: 12.5px;
+    padding-left: 10px;
+    border-color: rgb(108, 65, 112);
+    border-style: solid;
+    border-width: 0.1%;
+    color: black;
+    background: rgb(224, 136, 233);
+}
+
+.main-container {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    /*box model & color section*/
+    padding: 2.5%;
+    border: 0.1%;
+    border-color: rgb(29, 31, 246);
+    border-style: solid;
+    background-color: rgb(151, 204, 246);
+}
+
+.main-paragraph1 {
+    width: 49%;
+    height: 100%;
+    text-align: left;
+    font-size: smaller;
+    /*box model & color section*/
+    margin: 0;
+    padding: 0.5%;
+    border-width: 0.1%;
+    border-color: rgb(152, 62, 60);
+    border-style: solid;
+    font: rgb(56, 20, 17);
+    background-color: rgb(221, 154, 128);
+}
+
+.main-paragraph2 {
+    width: 49%;
+    height: 100%;
+    text-align: left;
+    font-size: smaller;
+    /*box model & color section*/
+    padding: 0.5%;
+    margin: 0;
+    border-width: 0.1%;
+    border-color: rgb(47, 105, 26);
+    border-style: dotted;
+    color: rgb(37, 58, 17);
+    background: rgb(160, 252, 78);
+}
